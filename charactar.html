@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Marvel</title>
+    <link rel="stylesheet" href="wstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+    <header>
+        <div id="logo">
+            <img src="IMG/logo.jpg" alt="Marvel Logo">
+        </div>
+        <style>
+            .featured-grid {
+                display: flex;
+                justify-content: center;
+                gap: 30px;
+                flex-wrap: wrap;
+                margin-bottom: 40px;
+            }
+            
+            .char-card {
+                position: relative;
+                width: 220px;
+                height: 330px;
+                border-radius: 15px;
+                overflow: hidden;
+                background-color: #000;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            }
+            
+            .char-card.featured {
+                width: 320px;
+                height: 480px;
+                border: 3px solid #ED1D24; 
+            }
+            
+            .char-card img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: 0.5s;
+            }
+            
+            .char-card:hover .movie-overlay {
+                opacity: 1;
+            }
+            
+            .char-card:hover img {
+                transform: scale(1.1);
+            }</style>
+    
+    </header>
+
+
+
+    <nav class="main-nav">
+        <ul class="desktop-menu">
+            <li><a href="index.html" class="mouse-cursor-gradient-tracking"><span>Home</span></a></li>
+            <li><a href="mcs.html" class="mouse-cursor-gradient-tracking"><span>Movies & Comics</span></a></li>
+            <li><a href="charactar.html" class="mouse-cursor-gradient-tracking"><span>Characters</span></a></li>
+            <li><a href="comics.html" class="mouse-cursor-gradient-tracking"><span>comics</span></a></li>
+        </ul>
+
+        <div class="mobile-menu-container">
+            <input type="checkbox" name="menu" id="menu" class="menu-toggler">
+            <label for="menu" class="menu-toggler-label">
+                <span class="menu-text">Menu</span>
+                <span class="close-icon">&times;</span>
+            </label>
+            
+            <ul class="stagger-menu">
+                <li style="--i: 0"><a href="index.html">Home</a></li>
+                <li style="--i: 1"><a href="mcs.html">Movies & Comics</a></li>
+                <li style="--i: 2"><a href="charactar.html">Characters</a></li>
+                <li style="--i: 3"><a href="comics.html">Comics</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="wrapper">
+        <div class="welcome-box">
+            <h1 class="marvel-title">Marvel Legends & Heroes</h1>
+        </div>
+    
+        <div class="info-area">
+            
+            <div class="char-section">
+                <h2 class="phase-title">FEATURED CHARACTERS</h2>
+                <div class="featured-grid">
+                    
+                    <div class="char-card featured">
+                        <img src="character/stark.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Iron Man</h3>
+                                <p>Tony Stark</p>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="char-card featured">
+                        <img src="character/003cap_ons_crd_03.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Captain America</h3>
+                                <p>Steve Rogers</p>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="char-card featured">
+                        <img src="character/spider.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Spider-Man</h3>
+                                <p>Peter Parker</p>
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+    
+            <div class="char-section">
+                <h2 class="phase-title">MARVEL CHARACTERS</h2>
+                <div class="movies-grid">
+                    
+                    <div class="char-card">
+                        <img src="character/thor.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Thor</h3>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="char-card">
+                        <img src="character/hulk.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Hulk</h3>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="char-card">
+                        <img src="character/natasha.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Black Widow</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/deadpool.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Deadpool</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/hawkeye_ons_crd_01.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Hawkeye</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/cap m.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Captain Marvel</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/antman.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Ant-Man</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/nick.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>nick fury</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/tanos.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>thanos</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/wanda.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>wanda</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/war.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>war machine</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/winter.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>winter soldier</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/shang.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>shang-chi</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/doom.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>doctor doom</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/vision.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>vision</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/ultron.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>ultron</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/sam.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>sam wilson</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/rocket.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>rocket raccoon</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/odin.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>odin</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/loki.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>loki</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/hela.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>hela</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/nebula.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>nebula</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/black.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>black panter</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/groot.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>groot</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/gamora.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>gamora</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/red.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>red skull</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/phil.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>phil</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="char-card">
+                        <img src="character/peter.jpg">
+                        <div class="movie-overlay">
+                            <div class="movie-info">
+                                <h3>Peter Quill</h3>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+    
+        </div>
+        
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Marvel Fan Project | Website designed by Aria.J</p>
+    </footer>
+    <script>
+        const buttons = document.querySelectorAll('.mouse-cursor-gradient-tracking');
+        buttons.forEach(btn => {
+            btn.onmousemove = function(e) {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+    
+                btn.style.setProperty('--x', x + 'px');
+                btn.style.setProperty('--y', y + 'px');
+            }
+        });
+    </script>
+</body>
+
+</html>

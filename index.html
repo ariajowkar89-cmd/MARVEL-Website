@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Marvel | home</title>
+    <link rel="stylesheet" href="wstyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div id="logo">
+            <img src="IMG/logo.jpg" alt="Marvel Logo">
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="desktop-menu">
+            <li><a href="index.html" class="mouse-cursor-gradient-tracking"><span>Home</span></a></li>
+            <li><a href="mcs.html" class="mouse-cursor-gradient-tracking"><span>Movies & Comics</span></a></li>
+            <li><a href="charactar.html" class="mouse-cursor-gradient-tracking"><span>Characters</span></a></li>
+            <li><a href="comics.html" class="mouse-cursor-gradient-tracking"><span>comics</span></a></li>
+        </ul>
+
+        <div class="mobile-menu-container">
+            <input type="checkbox" name="menu" id="menu" class="menu-toggler">
+            <label for="menu" class="menu-toggler-label">
+                <span class="menu-text">Menu</span>
+                <span class="close-icon">&times;</span>
+            </label>
+
+            <ul class="stagger-menu">
+                <li style="--i: 0"><a href="index.html">Home</a></li>
+                <li style="--i: 1"><a href="mcs.html">Movies & Comics</a></li>
+                <li style="--i: 2"><a href="charactar.html">Characters</a></li>
+                <li style="--i: 3"><a href="comics.html">Comics</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="wrapper">
+        
+        <div class="welcome-box">
+            <h1 class="marvel-title">Welcome to Marvel Universe</h1>
+        </div>
+
+        <div class="info-area">
+            
+            <div class="content-section">
+                <h2>A World of Endless Imagination</h2>
+                <p>
+                    The Marvel Universe is a massive collection of stories and characters that started more than 80 years ago. 
+                    What makes Marvel special is how it combines amazing superpowers with real human emotions. 
+                    Whether it's a teenager from Queens or a king from a hidden African nation, these stories 
+                    show us that anyone can be a hero if they have the courage to do what is right.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2>The Cinematic Revolution</h2>
+                <p>
+                    In the last decade, the Marvel Cinematic Universe (MCU) has become the biggest movie franchise in history. 
+                    By connecting different movies together, Marvel created a giant story that fans follow year after year. 
+                    From the first Iron Man movie to the massive battles in Avengers: Endgame, the MCU has brought 
+                    our favorite comic book pages to life on the big screen with incredible special effects.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2>Beyond the Big Screen</h2>
+                <p>
+                    Before the movies, everything started with the artists and writers who created these legends. 
+                    Names like Stan Lee, Jack Kirby, and Steve Ditko are responsible for creating the foundation 
+                    of everything we see today. Marvel comics are not just about fighting villains; they are about 
+                    friendship, family, and standing up for justice even when it's hard.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h2>A Global Community</h2>
+                <p>
+                    Today, Marvel is more than just a brand; it's a global community. Millions of fans around the world 
+                    collect comics, wear Marvel merch, and attend conventions to celebrate their favorite characters. 
+                    With new projects coming to Disney+ and new movies always in production, the future of the 
+                    Marvel Universe looks brighter and more exciting than ever before.
+                </p>
+            </div>
+            
+            <div class="quick-facts">
+                <h3>Did You Know?</h3>
+                <ul>
+                    <li>Spider-Man is the most popular Marvel character globally.</li>
+                    <li>The first Marvel comic was published in 1939.</li>
+                    <li>Wolverine was originally supposed to be a villain.</li>
+                    <li>Iron Man's suit was inspired by real-life technology.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="video-container">
+            <h2>Watch the Latest trailer</h2>
+            <div class="video-link">
+                <a href="https://www.youtube.com/watch?v=aBlsrtxuwss" target="_blank">
+                    <img src="IMG/poster.png" alt="Click to Watch" class="trailer-img">
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Marvel Fan Project | Website designed by Aria.J</p>
+    </footer>
+
+    <script>
+        const buttons = document.querySelectorAll('.mouse-cursor-gradient-tracking');
+        buttons.forEach(btn => {
+            btn.onmousemove = function (e) {
+                const rect = btn.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                btn.style.setProperty('--x', x + 'px');
+                btn.style.setProperty('--y', y + 'px');
+            }
+        });
+    </script>
+</body>
+</html>
